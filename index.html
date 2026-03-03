@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>✨ Pokémon Team Builder ✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="page-wrapper">
+
+  <!-- Header -->
+  <header>
+    <div class="header-bubble">
+      <h1>✨ Pokémon Team Builder ✨</h1>
+      <p>Find your faves &amp; build your dream team~ 💜</p>
+    </div>
+  </header>
+
+  <!-- Search Card -->
+  <div class="card">
+    <div class="card-title">🔍 Name or ID</div>
+    <div class="search-row">
+      <input type="text" id="pokemon-input" placeholder="e.g. eevee or 133" autocomplete="off"/>
+      <button id="search-btn">Find ✦</button>
+    </div>
+  </div>
+
+  <!-- Status Message -->
+  <div id="status-msg"></div>
+
+  <!-- Pokemon Preview Card -->
+  <div class="card" id="pokemon-preview">
+
+    <div class="poke-spotlight">
+      <img id="pokemon-img" src="" alt="Pokémon"/>
+      <div class="poke-name" id="pokemon-name"></div>
+      <div class="poke-id" id="pokemon-id"></div>
+      <div class="type-badges" id="type-badges"></div>
+    </div>
+
+    <div class="audio-wrap">
+      <button id="play-cry-btn">🔊 Play Cry~</button>
+    </div>
+    <audio id="pokemon-audio"></audio>
+
+    <div class="card-title">💫 Choose 4 Moves</div>
+    <div class="moves-grid">
+      <div class="move-group"><label for="move-1">Move 1</label><select id="move-1"></select></div>
+      <div class="move-group"><label for="move-2">Move 2</label><select id="move-2"></select></div>
+      <div class="move-group"><label for="move-3">Move 3</label><select id="move-3"></select></div>
+      <div class="move-group"><label for="move-4">Move 4</label><select id="move-4"></select></div>
+    </div>
+
+    <button id="add-team-btn">🌸 Add to Team 🌸</button>
+  </div>
+
+  <!-- Team Card -->
+  <div class="card" id="team-section">
+    <div class="paw-divider">🐾 🐾 🐾 🐾 🐾</div>
+    <div class="team-label">💜 Your Team 💜</div>
+    <div class="team-list" id="team-list"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
